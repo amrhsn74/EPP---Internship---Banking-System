@@ -1,0 +1,34 @@
+# --- Secrets -----------------------------------------------------------------
+# The Gemini key lives here. Stage 3 explicitly requires keys stay out of source.
+.env
+.env.*
+!.env.example
+
+# --- Course materials (given to us, not our work product) --------------------
+EPP_W2_Live_Demo.ipynb
+EPP_W2_Task_Banking_Assistant.pdf
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Caches ------------------------------------------------------------------
+# HuggingFace datasets cache (Banking77 downloads here — large, regenerable)
+.cache/
+*.arrow
+
+# Classifier prediction cache, if we add one so a 429 mid-run doesn't
+# cost the whole scoring pass (plan §4, decision D6)
+.cache_predictions/
+*.cache.json
+
+# --- Editors / OS ------------------------------------------------------------
+.vscode/
+.idea/
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini
